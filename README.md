@@ -36,6 +36,4 @@ The program allows users to register, post content, follow others, and view a fe
 | **Polymorphism** | Virtual functions for displaying post types or users |
 | **Abstraction** | Interfaces for user interaction and data handling |
 
----
 
-## 📂 Project Structure
